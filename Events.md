@@ -1,0 +1,1 @@
+Melissa is hosting Hack Oregon this Thursday, August 7th: http://www.meetup.com/Hack-Oregon-Data-Visualization-for-Public-Good/events/198790902/

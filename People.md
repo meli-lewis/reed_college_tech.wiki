@@ -26,4 +26,4 @@
 
 ## Front end
 
-** Mark Hintz ** '12
+**Mark Hintz** '12

@@ -26,7 +26,7 @@
 
 # Web development
 
-**Tristan Roberts** knows more about Java web development that he would probably care to
+**Tristan Roberts** knows more about Java web development than he would probably care to
 
 ## Back end
 

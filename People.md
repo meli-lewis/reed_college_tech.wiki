@@ -26,7 +26,7 @@
 
 # Web development
 
-**Tristan Roberts** is all up Enterprise Java's bizniz
+**Tristan Roberts** knows more about Java web development that he would probably care to
 
 ## Back end
 

@@ -26,6 +26,8 @@
 
 # Web development
 
+**Tristan Roberts** is all up Enterprise Java's bizniz
+
 ## Back end
 
 ## Front end

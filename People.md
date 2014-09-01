@@ -1,20 +1,24 @@
 # Community management
 
-**Firstname Lastname** '14 does stuff and things, blah blah blah blah!
+**Kara Sowles** works as a community manager at [Puppet Labs](http://puppetlabs.com/) in Portland, OR.
 
 # Data science
 
 # Data visualization
 
-**[Melissa Lewis](meli-lewis.github.com)** '13 works at [Periscopic](http://www.periscopic.com/) in Portland, Oregon. She's a member of several Meetup groups including [PyLadies PDX](http://www.meetup.com/PyLadies-PDX/) and [Hack Oregon](http://www.meetup.com/Hack-Oregon-Data-Visualization-for-Public-Good/). Feel free to get in touch with her if you would like to know more about what she or her company are up to!
+**[Melissa Lewis](meli-lewis.github.com)** '13 works at [Periscopic](http://www.periscopic.com/) in Portland, Oregon. She's a member and organizer of several Meetup groups including [PyLadies PDX](http://www.meetup.com/PyLadies-PDX/), [PDX Data Visualization](www.meetup.com/PDX-Data-Visualization/), and [Hack Oregon](http://www.meetup.com/Hack-Oregon-Data-Visualization-for-Public-Good/). Feel free to get in touch with her if you would like to know more about what she or her company are up to!
 
 # Mobile development
 
 # Security
 
+**Roland Shoemaker**
+
 # System administration
 
 # Technical writing
+
+**Justin Holguin**
 
 # User experience or user interface design
 

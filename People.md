@@ -6,13 +6,13 @@
 
 # Data visualization
 
-**[Melissa Lewis](meli-lewis.github.com)** '13 works at [Periscopic](http://www.periscopic.com/) in Portland, Oregon. She's a member and organizer of several Meetup groups including [PyLadies PDX](http://www.meetup.com/PyLadies-PDX/), [PDX Data Visualization](www.meetup.com/PDX-Data-Visualization/), and [Hack Oregon](http://www.meetup.com/Hack-Oregon-Data-Visualization-for-Public-Good/). Feel free to get in touch with her if you would like to know more about what she or her company are up to!
+**[Melissa Lewis](http://meli-lewis.github.com)** '13 works at [Periscopic](http://www.periscopic.com/) in Portland, Oregon. She's a member and organizer of several Meetup groups including [PyLadies PDX](http://www.meetup.com/PyLadies-PDX/), [PDX Data Visualization](http://www.meetup.com/PDX-Data-Visualization/), and [Hack Oregon](http://www.meetup.com/Hack-Oregon-Data-Visualization-for-Public-Good/). Feel free to get in touch with her if you would like to know more about what she or her company are up to!
 
 # Mobile development
 
 # Security
 
-**Roland Shoemaker**
+[**Roland Shoemaker**](https://github.com/rolandshoemaker) is a freelance developer, security researcher, and professional python-hater.
 
 # System administration
 

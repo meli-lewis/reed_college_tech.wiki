@@ -27,13 +27,10 @@
 # Web development
 
 **Tristan Roberts** knows more about Java web development than he would probably care to
-
+**Mikey Badr** Student at Nashville Software School. Learning node. Interested in all things js, design, development, etc....
 ## Back end
 
 ## Front end
 
 **Mark Hintz** '12
 
-**Mikey Badr**
-
-Student at Nashville Software School. Learning node. Interested in all things js, design, development, etc....

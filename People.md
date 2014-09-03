@@ -12,7 +12,7 @@
 
 # Security
 
-[**Roland Shoemaker**](https://github.com/rolandshoemaker) is a freelance developer, security researcher, and professional python-hater.
+[**Roland Shoemaker**](https://github.com/rolandshoemaker) is a freelance developer, security researcher, and professional python-hater. (Have any security related questions? trying to understand collisions in hashing algorithms? need feasibly small amounts of code audited? feel free to [email](rolandshoemaker@gmail.com) me...)
 
 # System administration
 

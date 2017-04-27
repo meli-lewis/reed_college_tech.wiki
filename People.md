@@ -22,6 +22,8 @@
 
 # User experience or user interface design
 
+**Kaori Freda** '15 has some experience with user research!
+
 # Web design
 
 # Web development
